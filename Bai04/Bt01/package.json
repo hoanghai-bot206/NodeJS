@@ -1,0 +1,17 @@
+{
+  "name": "bt01",
+  "version": "1.0.0",
+  "description": "Website ca nhan su dung Node.js va Express",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "dependencies": {
+    "express": "^5.3.0"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs"
+}
