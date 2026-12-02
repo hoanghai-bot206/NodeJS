@@ -84,7 +84,5 @@ PHẦN II. TRIỂN KHAI ỨNG DỤNG LÊN FREE HOST
 
 1. Đường dẫn nộp bài
 
-GitHub: [Dán đường dẫn repository GitHub tại đây]
-
-Website: [Dán đường dẫn ứng dụng Render tại đây]
+Website:https://nodejs-1-7f20.onrender.com/products
 
