@@ -125,20 +125,5 @@ Cấu hình Start Command: npm start.
 Thêm biến môi trường MONGO_URI và NODE_ENV=production.
 Nhấn Deploy và chờ ứng dụng khởi chạy thành công.
 Link ứng dụng đã triển khai
-Website/API: [DÁN LINK RENDER CỦA BẠN VÀO ĐÂY]
-GitHub: [DÁN LINK REPOSITORY CỦA BẠN VÀO ĐÂY]
-Ảnh minh chứng triển khai
-
-Ảnh 8: Deploy thành công trên Render
-
-!Render deployment
-
-Ảnh 9: Kiểm tra API online
-
-!Online API
-
-6. Kết luận
-
-Đã xây dựng thành công API quản lý công việc bằng Node.js, Express.js và MongoDB.
-
-Các chức năng CRUD, lọc dữ liệu và kiểm thử API bằng Postman đã được thực hiện. Dự án được lưu trữ trên GitHub và triển khai trên nền tảng hosting miễn phí.
+Website/API: https://nodejs-9jmf.onrender.com/
+GitHub: https://github.com/hoanghai-bot206
