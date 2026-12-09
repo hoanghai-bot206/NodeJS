@@ -1,0 +1,59 @@
+
+extends layout
+
+block content
+    .container
+        h2 Nhập thông tin học sinh
+
+        if error
+            .error= error
+
+        form(action="/calculate" method="POST")
+            .form-group
+                label(for="fullname") Họ và tên
+                input#fullname(
+                    type="text"
+                    name="fullname"
+                    placeholder="Nhập họ và tên"
+                    required
+                    minlength="2"
+                    maxlength="100"
+                )
+
+            .form-group
+                label(for="regular") Điểm thường xuyên (20%)
+                input#regular(
+                    type="number"
+                    name="regular"
+                    min="0"
+                    max="10"
+                    step="0.1"
+                    placeholder="0 - 10"
+                    required
+                )
+
+            .form-group
+                label(for="midterm") Điểm giữa kỳ (30%)
+                input#midterm(
+                    type="number"
+                    name="midterm"
+                    min="0"
+                    max="10"
+                    step="0.1"
+                    placeholder="0 - 10"
+                    required
+                )
+
+            .form-group
+                label(for="final") Điểm cuối kỳ (50%)
+                input#final(
+                    type="number"
+                    name="final"
+                    min="0"
+                    max="10"
+                    step="0.1"
+                    placeholder="0 - 10"
+                    required
+                )
+
+            button(type="submit") Tính điểm trung bình

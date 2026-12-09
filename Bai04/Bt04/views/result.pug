@@ -1,0 +1,36 @@
+
+extends layout
+
+block content
+    .container
+        h2 Kết quả học tập
+
+        .student-info
+            p
+                strong Họ và tên:
+                |  #{fullname}
+
+        table
+            tr
+                th Môn đánh giá
+                th Điểm
+                th Trọng số
+            tr
+                td Thường xuyên
+                td= regular
+                td 20%
+            tr
+                td Giữa kỳ
+                td= midterm
+                td 30%
+            tr
+                td Cuối kỳ
+                td= final
+                td 50%
+
+        .result-box
+            p Điểm trung bình
+            h1= average
+            h2 Xếp loại: #{classification}
+
+        a.btn(href="/") Tính điểm học sinh khác
