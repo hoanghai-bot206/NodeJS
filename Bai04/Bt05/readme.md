@@ -115,5 +115,5 @@ Hình 7: Middleware ghi nhật ký
 PHẦN 2. TRIỂN KHAI ỨNG DỤNG TRÊN FREE HOSTING
 1. Nền tảng triển khai
 
-Website: https://render.com/
+Website: https://nodejs-2-e8r6.onrender.com/
 
