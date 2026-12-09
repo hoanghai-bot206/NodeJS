@@ -1,0 +1,14 @@
+
+{
+  "name": "bt05-library",
+  "version": "1.0.0",
+  "description": "Ung dung quan ly thu vien theo mo hinh MVC",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^5.3.0",
+    "pug": "^3.0.3"
+  }
+}

@@ -1,0 +1,55 @@
+
+extends layout
+
+block content
+    .container
+        .heading
+            h2 Danh sách sách
+            a.btn(href="/add") + Thêm sách
+
+        form.search(action="/" method="GET")
+            input(
+                type="text"
+                name="keyword"
+                placeholder="Tìm theo mã, tên, tác giả, thể loại..."
+                value=keyword
+            )
+            button(type="submit") Tìm kiếm
+            a.btn-secondary(href="/") Làm mới
+
+        p.total Tổng số sách tìm thấy: #{books.length}
+
+        .table-wrapper
+            table
+                thead
+                    tr
+                        th Mã sách
+                        th Tên sách
+                        th Tác giả
+                        th Thể loại
+                        th Năm XB
+                        th Số lượng
+                        th Thao tác
+
+                tbody
+                    if books.length
+                        each book in books
+                            tr
+                                td= book.code
+                                td= book.name
+                                td= book.author
+                                td= book.category
+                                td= book.year
+                                td= book.quantity
+                                td.actions
+                                    a.action-view(href="/" + book.id) Xem
+                                    a.action-edit(href="/" + book.id + "/edit") Sửa
+                                    form(
+                                        action="/" + book.id + "/delete"
+                                        method="POST"
+                                        onsubmit="return confirm('Bạn có chắc muốn xóa sách này?')"
+                                    )
+                                        button.action-delete(type="submit") Xóa
+                    else
+                        tr
+                            td(colspan="7") Không tìm thấy sách nào.

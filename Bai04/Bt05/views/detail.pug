@@ -1,0 +1,34 @@
+
+extends layout
+
+block content
+    .container
+        h2 Chi tiết sách
+
+        .detail-card
+            p
+                strong Mã sách:
+                |  #{book.code}
+
+            p
+                strong Tên sách:
+                |  #{book.name}
+
+            p
+                strong Tác giả:
+                |  #{book.author}
+
+            p
+                strong Thể loại:
+                |  #{book.category}
+
+            p
+                strong Năm xuất bản:
+                |  #{book.year}
+
+            p
+                strong Số lượng:
+                |  #{book.quantity}
+
+        a.btn(href="/") Quay lại danh sách
+        a.btn-secondary(href="/" + book.id + "/edit") Chỉnh sửa

@@ -1,0 +1,37 @@
+
+extends layout
+
+block content
+    .container.form-container
+        h2 Thêm sách mới
+
+        if error
+            .alert= error
+
+        form(action="/add" method="POST")
+            .form-group
+                label Mã sách
+                input(type="text" name="code" value=book.code required maxlength="20")
+
+            .form-group
+                label Tên sách
+                input(type="text" name="name" value=book.name required maxlength="150")
+
+            .form-group
+                label Tác giả
+                input(type="text" name="author" value=book.author required maxlength="100")
+
+            .form-group
+                label Thể loại
+                input(type="text" name="category" value=book.category required maxlength="50")
+
+            .form-group
+                label Năm xuất bản
+                input(type="number" name="year" value=book.year required min="1000" max="2026")
+
+            .form-group
+                label Số lượng
+                input(type="number" name="quantity" value=book.quantity required min="0" max="100000")
+
+            button.btn(type="submit") Lưu sách
+            a.btn-secondary(href="/") Quay lại
